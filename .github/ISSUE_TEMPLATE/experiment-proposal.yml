@@ -1,0 +1,32 @@
+name: Experiment proposal
+description: Propose a falsifiable NEXUS experiment
+title: "[Experiment]: "
+labels: ["research", "experiment"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What specific question will this experiment answer?
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Falsifiable hypothesis
+      description: State what result would support or contradict it.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Experimental design
+      description: Conditions, baselines, ablations, seeds, and controls.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics and expected interpretation
+    validations:
+      required: true
